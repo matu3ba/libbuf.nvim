@@ -1,5 +1,10 @@
 #### Low level library for buffers in neovim ####
 
+> [!IMPORTANT]
+> **This repository is archived and was never completed.**
+>
+> Instead I made it usable as library at **[matu3ba/project.nvim](https://github.com/matu3ba/project.nvim)**.
+
 wip todo. see ./TODO and my dotfiles.
 
 Goals: Master buffer to control all buffers based on user-annotated directories.
